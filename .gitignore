@@ -1,64 +1,24 @@
-# Dependencies
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-
-# Environment variables
+# Environment (secrets)
 .env
 .env.local
-.env.development.local
-.env.test.local
-.env.production.local
 
-# Logs
-logs
-*.log
+# Node modules
+/node_modules
 
-# Runtime data
-pids
-*.pid
-*.seed
-*.pid.lock
+# Compilation output
+/dist
 
-# Coverage directory used by tools like istanbul
-coverage/
+# pnpm deploy output
+/bundle
 
-# Build outputs
-build/
-dist/
-out/
+# Hardhat Build Artifacts
+/artifacts
 
-# IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-*~
+# Hardhat compilation (v2) support directory
+/cache
 
-# OS generated files
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
+# Typechain output
+/types
 
-# Test files
-test-results/
-playwright-report/
-test-results.xml
-
-# Temporary files
-tmp/
-temp/
-
-# Security
-.secret-stack/
-*.pem
-*.key
-*.crt
-
-# Snyk Security Extension - AI Rules (auto-generated)
-.github/instructions/snyk_rules.instructions.md
+# Hardhat coverage reports
+/coverage
